@@ -1,0 +1,6 @@
+{
+  "name": "Smart Hybrid Attendance",
+  "description": "Smart Class Attendance and Learning Management System for offline LAN and online classrooms, featuring dynamic QR codes, absenteeism tracking, PDF report exports, and Gemini AI analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
